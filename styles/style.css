@@ -63,7 +63,7 @@ blockquote {
     min-height: 856px;
 }
 
-.intro__content {
+.content {
     display: flex;
     flex-direction: column;
     gap: 50px;
@@ -73,14 +73,14 @@ blockquote {
     display: block;
 }
 
-.title {
+.content__title {
     font-weight: 700;
     font-size: 55px;
     line-height: 109%; /* или 60px  */
     letter-spacing: -0.5px;
 }
 
-.intro__content-text {
+.content__text {
     font-weight: 400;
     font-size: 18px;
     line-height: 156%; /* или 28px */
@@ -89,7 +89,7 @@ blockquote {
     max-width: 460px;
 }
 
-.intro__content-button {
+.content__button {
     display: inline-block;
     border: none;
     border-radius: 5px;
@@ -101,10 +101,11 @@ blockquote {
     line-height: 129%; /* или 18px */
     letter-spacing: 1px;
     text-align: center;
-    padding: 16px 10px
+    padding: 16px 10px;
 }
 
-.bike-model {            /* добавить липкий велосипед */
+.bike-model {
+    /* добавить липкий велосипед */
     margin-top: 167px;
     display: flex;
     align-items: center;
@@ -134,12 +135,52 @@ blockquote {
 .ride__content-text {
     display: flex;
     flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
 }
 
 .ride__content-title {
-    display: block;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 34px;
+    line-height: 129%; /* or 44px */
+    letter-spacing: -0.5px;
 }
 
 .ride__content-author {
     display: block;
+}
+
+.ride__content-author-name {
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 160%; /*  or 32px*/
+}
+
+.ride__content-author-profession {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 175%; /* or 28px */
+    color: #222222;
+    opacity: 0.7;
+}
+
+.highway {
+    padding: 60px 0 60px 120px;
+}
+
+.highway__images-list {  /* добавить две круглые кнопки */
+    margin: 80px 0 110px;
+    list-style-type: none;
+    max-height: 450px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    overflow-x: auto;
+}
+
+.bikes {
+    padding: 60px 120px;
 }
