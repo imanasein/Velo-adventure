@@ -171,7 +171,8 @@ blockquote {
     padding: 60px 0 60px 120px;
 }
 
-.highway__images-list {  /* добавить две круглые кнопки */
+.highway__images-list {
+    /* добавить две круглые кнопки */
     margin: 80px 0 110px;
     list-style-type: none;
     max-height: 450px;
@@ -183,4 +184,129 @@ blockquote {
 
 .bikes {
     padding: 60px 120px;
+}
+
+.section-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.bikes__menu {
+    display: flex;
+    align-items: flex-end;
+}
+
+.bikes__menu-list {
+    display: flex;
+    gap: 40px;
+}
+
+.bikes__menu-list-item {
+    list-style-type: none;
+}
+
+.bikes__menu-link {
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 156%; /* or 28px*/
+    color: #222222;
+    opacity: 0.7;
+    text-decoration: none;
+}
+
+a.link-active {
+    color: #151515;
+    font-weight: 600;
+    opacity: 100%;
+}
+
+.bikes__list {
+    display: flex;
+    gap: 30px;
+}
+
+.card {
+    padding: 86px 20px 20px;
+}
+
+.bikes__list-item {
+    list-style-type: none;
+}
+
+.card__bike-name {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 122%; /* or 22px */
+}
+
+a.card__bike {
+    text-decoration: none;
+    color: #151515;
+}
+
+.training {
+    padding: 150px 120px 120px;
+}
+
+.content__container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.content__menu-list {
+    display: flex;
+    gap: 30px;
+}
+
+.content__menu-list-item {
+    list-style-type: none;
+}
+
+.content__menu-link {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 156%; /* or 28px */
+    text-decoration: none;
+    color: #151515;
+}
+
+.content__menu {
+    padding-top: 132px;
+}
+
+.footer {
+    padding: 80px 120px 60px;
+    background-color: #efefef;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.footer__title {
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 133%; /* or 32px */
+}
+
+.footer__form-email {
+    width: 360px;
+    height: 50px;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 215%; /* or  28px */
+    color: #151515;
+    opacity: 0.7;
+    border-radius: 5px;
+    border-color: rgb(199, 199, 199, 0.5);
+    padding-left: 20px;
+}
+
+.footer__copyright {
+    margin-top: 50px;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 140%; /* or 20px */
+    color: #cfcfcf;
 }

@@ -104,13 +104,13 @@
                     <nav class="bikes__menu">
                         <ul class="bikes__menu-list">
                             <li class="bikes__menu-list-item">
-                                <a class="bikes__menu-link">Шоссе</a>
+                                <a class="bikes__menu-link link-active" href="#0">Шоссе</a>
                             </li>
                             <li class="bikes__menu-list-item">
-                                <a class="bikes__menu-link">Грэвел</a>
+                                <a class="bikes__menu-link" href="#0">Грэвел</a>
                             </li>
                             <li class="bikes__menu-list-item">
-                                <a class="bikes__menu-link">TT</a>
+                                <a class="bikes__menu-link" href="#0">TT</a>
                             </li>
                         </ul>
                     </nav>
@@ -118,14 +118,67 @@
                 <ul class="bikes__list" >
                     <li class="bikes__list-item">
                         <article class="card">
-                            
+                            <a class="card__bike" href="#0">
+                                <img class="card__bike-image" src="./images/Cervelo.png" alt="изображение велосипеда фирмы Cervelo">
+                                <p class="card__bike-name">Cervelo Caledonia-5</p>
+                            </a>
+                        </article>
+                    </li>
+                    <li class="bikes__list-item">
+                        <article class="card">
+                            <a class="card__bike" href="#0">
+                                <img class="card__bike-image" src="./images/Cannondale.png" alt="изображение велосипеда фирмы Cannondale">
+                                <p class="card__bike-name">Cannondale Systemsix Himod</p>
+                            </a>
+                        </article>
+                    </li>
+                    <li class="bikes__list-item">
+                        <article class="card">
+                            <a class="card__bike" href="#0">
+                                <img class="card__bike-image" src="./images/Trek.png" alt="изображение велосипеда фирмы Trek">
+                                <p class="card__bike-name">Trek Domane SL-7</p>
+                            </a>
                         </article>
                     </li>
                 </ul>
-
             </section>
-            <section></section>
+            <section class="training">
+                <div class="content__container">
+                    <article class="content">
+                        <h1 class="content__title">
+                            <span class="aligned-text">Тренировки</span>
+                        </h1>
+                        <p class="content__text">
+                            Чтобы найти маршрут для тренировки можно воспользоваться 
+                            сервисом Komoot, а записать эти тренировки поможет приложение 
+                            Strava, а также это приложение позволит построить тренировочный план.
+                        </p>
+                        <div class="content__menu">
+                            <ul class="content__menu-list">
+                                <li class="content__menu-list-item">
+                                    <a class="content__menu-link" href="#0">Strava</a>
+                                </li>
+                                <li class="content__menu-list-item">
+                                    <a class="content__menu-link" href="#0">Komoot</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </article>
+                    <div class="training__image-container">
+                        <img class="training__image" src="./images/Trenning-road.png" alt="загородное шоссе плавный поворот влево на фоне леса">
+                    </div>
+                </div>
+            </section>
         </main>
-        <footer class="footer"></footer>
+        <footer class="footer">
+            <h3 class="footer__title">
+                <span class="aligned-text">Подпишитесь на</span>
+                <span class="aligned-text">рассылку —</span>
+            </h3>
+            <form class="footer__form">
+                <input class="footer__form-email" type="email" placeholder="Ваш e-mail" id="email" />
+            </form>
+            <p class="footer__copyright">© Road Club 2021</p>
+        </footer>
     </body>
 </html>
